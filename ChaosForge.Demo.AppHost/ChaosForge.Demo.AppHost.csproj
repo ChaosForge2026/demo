@@ -18,6 +18,7 @@
 
     <ItemGroup>
         <ProjectReference Include="..\ChaosForge.EnumContractMapper.Demo\ChaosForge.EnumContractMapper.Demo.csproj" />
+        <ProjectReference Include="..\ChaosForge.EtcdProvider.Demo\ChaosForge.EtcdProvider.Demo.csproj" />
     </ItemGroup>
 
 </Project>
